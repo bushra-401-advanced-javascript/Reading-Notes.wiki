@@ -37,3 +37,6 @@
 - this step isn’t always necessary
 - see if you can cut out a few lines or do something simpler
 - make sure all your variables are named with long meaningful names
+
+#### Note:
+**70% of your time should be spent in steps 1-3**
