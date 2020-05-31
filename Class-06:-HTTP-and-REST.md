@@ -45,3 +45,24 @@ Response Body | ✔ | ❌ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 - each `Header` takes a new line
 - a `Header` is a  `key: value` pair, or if a key has more that one value `key: value1; value2; value3` 
 - the `Headers` section is terminated with an empty line
+
+
+***
+
+# REST
+
+- REST stands for _REpresentational State Transfer_
+- Rest uses a common set of methods to operate on the state of a resource, generally using HTTP as the transfer protocol
+
+![RESTful Endpoint](https://avaldes.com/wp-content/uploads/2017/08/REST_URL_structure.png)
+
+- RESTful endpoints perform CRUD operations over HTTP and deliver data in `JSON` format
+
+![CRUD operations and HTTP methods](https://www.edureka.co/blog/wp-content/uploads/2019/06/CRUD-Operations-What-is-REST-API-Edureka-1.png)
+
+
+***
+
+# REST Documentation (Swagger)
+
+- The standard for documenting REST APIs is with a “live” documentation system: Open API
