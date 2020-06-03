@@ -7,6 +7,9 @@
 
 - adds callback triggers to route parameters, where name is the name of the parameter and callback is the callback function
 - the callback function parameters:  
-  - req  request Obj
-  - res  response Obj
-  - next  indicates the next middleware function
+  - req  
+request Obj
+  - res  
+response Obj
+  - next  
+indicates the next middleware function
