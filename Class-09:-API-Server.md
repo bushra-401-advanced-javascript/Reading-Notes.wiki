@@ -13,3 +13,12 @@ request Obj
 response Obj
   - next  
 indicates the next middleware function
+
+# Middleware Functions
+-  functions which are passed control during execution of asynchronous functions
+
+## Types of Middleware Functions:
+- document middleware
+-  model middleware
+-  query middleware
+- aggregate middleware
