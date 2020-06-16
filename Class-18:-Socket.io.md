@@ -17,8 +17,15 @@ Socket.io is generally divided into two parts:
 
 ### TCP vs Socket.io connections
 
-   | TCP | Socket.io
+  \- | TCP | Socket.io
 ---|-----|-----------
-connection|
+connection| TCP keep-alive connection directly to a server| HTTP connection and WebSocket Protocol to keep alive
+
 
 # Messaging
+
+Events are sent and received in Socket.io the same as with the standard node events:
+- `emit()` --> send events
+- `on()` --> receive events
+- not every client will have a listener for every event
+- the server may not have a listener for every event a client sends
