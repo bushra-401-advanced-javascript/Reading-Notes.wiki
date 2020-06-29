@@ -22,3 +22,6 @@ React components can be tested mainly either:
 - This is NOT what actually gets deployed when you want your React website to go live
 - React is an index.html file that uses Javascript to render components in the browser 
 - The node server is only there to aid in your development 
+- You can deploy your react application on Github using Gith hub pages we use `npm run build`
+- This command executed from the root folder of your React application will output a static website containing no more than the index.html js and CSS files required to open your app
+- Each react app must have Secret token in the repository housing your react app
