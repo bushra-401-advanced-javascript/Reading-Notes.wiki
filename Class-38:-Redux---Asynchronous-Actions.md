@@ -8,7 +8,7 @@
 
 ## Redux Thunk middleware
 
-- **Thunk:** in general, thunk is a type of function that wraps an expression to delay it's evaluation
+- **Thunk:** in general, a thunk is a type of function that wraps an expression to delay its evaluation
 
 - **Thunk Middleware:**
   - allows writing action creators that return a function instead of an action
